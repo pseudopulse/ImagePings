@@ -1,0 +1,13 @@
+{
+	"name": "ImagePings",
+	"version_number": "1.1.4",
+	"website_url": "https://github.com/pseudopulse/ImagePings",
+	"description": "A collection of changes to content added by Alloyed Collective.",
+	"dependencies": [
+		"bbepis-BepInExPack-5.4.9",
+		"RiskofThunder-HookGenPatcher-1.2.1",
+		"tristanmcpherson-R2API-5.0.5",
+		"pseudopulse-Rebindables-1.0.4",
+		"pseudopulse-SoundFixer-1.0.0"
+	]
+}

@@ -1,0 +1,11 @@
+{
+	"name": "ImagePings",
+	"version_number": "1.0.0",
+	"website_url": "https://github.com/pseudopulse/ImagePings",
+	"description": "Allows placing images, gifs, and videos in-world at your ping location (or above head) by sending links to them in chat!",
+	"dependencies": [
+		"bbepis-BepInExPack-5.4.9",
+		"RiskofThunder-HookGenPatcher-1.2.1",
+		"tristanmcpherson-R2API-5.0.5"
+	]
+}

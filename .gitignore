@@ -1,0 +1,4 @@
+# libs and build directories
+ImagePings/bin
+ImagePings/obj
+build.sh
